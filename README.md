@@ -1,5 +1,7 @@
 # PatentForge Prompts
 
+Six prompts that inventors paste into Claude or Gemini for a patent feasibility analysis, which is research help and not legal advice. [A Fork Commons project](https://forkcommons.org/projects/patentforge-prompts.html).
+
 > **This tool is NOT legal advice.** PatentForge Prompts is an AI-powered research tool that helps inventors organize their thinking before consulting a patent attorney. It does not create an attorney-client relationship. The author is not a lawyer. Always consult a registered patent attorney before making filing decisions. See [LEGAL_NOTICE.md](LEGAL_NOTICE.md) and [Terms of Service](docs/terms.html) for full details.
 
 **License:** [CC BY-SA 4.0](LICENSE) — derivative works must retain all legal disclaimers.
